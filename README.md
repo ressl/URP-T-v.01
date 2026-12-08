@@ -61,3 +61,11 @@ Y-8 COUTION CAN CRASCH SERVICES
 Y-9 COUTION CAN CRASCH SERVICES
 Y-I-Improved OS detection with 2 pseudorandom ports 
 Y-Y-1 Compile a aprox OS Overview
+
+---
+
+<!-- ressl-footer -->
+**Robert Ressl** · [ressl.ch](https://ressl.ch) · [@ressl](https://github.com/ressl)
+
+If this project is useful to you, consider supporting development: [Buy Me a Coffee](https://buymeacoffee.com/ressl).
+
